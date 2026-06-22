@@ -1,6 +1,6 @@
 # Projet de Fin de Module Deep Learning
 
-**Auteur :** Manus AI
+**Auteur : Sara Boufares
 
 ## Introduction
 
